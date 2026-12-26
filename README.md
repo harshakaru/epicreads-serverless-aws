@@ -26,12 +26,44 @@ Used my own Spaceship domain and DNS instead of Route 53.
 ## Lambda environment variables
 TABLE_NAME, RECEIVER_EMAIL, SENDER_EMAIL
 
-## Demo
+## Screenshots
 The site may be taken offline to avoid AWS charges.
 
-![Home page](screenshots/home.png)
-![Ebook request form](screenshots/form.png)
-![Email received](screenshots/email.png)
+### Home page
+![Home page](screenshots/01-home.png)
+
+### Form success message
+![Form success message](screenshots/02-form-success.png)
+
+### Email received
+![Email received](screenshots/03-email.png)
+
+### S3 bucket
+![S3 bucket](screenshots/04-s3.png)
+
+### CloudFront distribution
+![CloudFront distribution](screenshots/05-cloudfront.png)
+
+### SSL certificate
+![SSL certificate](screenshots/06-certificate.png)
+
+### API Gateway
+![API Gateway](screenshots/07-api-gateway.png)
+
+### Lambda function
+![Lambda function](screenshots/08-lambda.png)
+
+### DynamoDB items
+![DynamoDB items](screenshots/09-dynamodb.png)
+
+### SES verified identity
+![SES verified identity](screenshots/10-ses.png)
+
+### IAM role
+![IAM role](screenshots/11-iam.png)
+
+### CloudWatch logs
+![CloudWatch logs](screenshots/12-cloudwatch.png)
 
 ## Credit
 Based on Project 1 of Pravin Mishra's Udemy course
