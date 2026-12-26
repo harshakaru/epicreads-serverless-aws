@@ -12,9 +12,10 @@ their name and email under "Get Your Free Ebook" and clicks "Download ebook".
    goes to the visitor.
 
 ## Architecture
-User -> Spaceship DNS -> CloudFront (HTTPS) -> S3 (static site)
-Ebook request form -> API Gateway -> Lambda -> DynamoDB and SES
-Logs -> CloudWatch
+![Architecture diagram](architecture.png)
+
+Diagram adapted from Pravin Mishra's course, with Spaceship DNS in place of Route 53.
+The form request is sent from the visitor's browser to API Gateway, not by S3 itself.
 
 ## Services
 S3, CloudFront, Certificate Manager, API Gateway, Lambda (Node.js),
